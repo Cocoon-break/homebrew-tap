@@ -1,9 +1,9 @@
 cask "xpaste" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.8.0"
-  sha256 arm:   "def9b24fa09f6701a9f2a4a381d3b39777de54ea355f56460c7aa71ba872b9a0",
-         intel: "bd8649a4ca0e1f40311a359566aa0971c8131e1f6b3bba4d64b6f492bd8f8b44"
+  version "0.9.0"
+  sha256 arm:   "03a7073dec1e194243bb3fe6720c69eb75197cb818182481cd97ccc2c45fc885",
+         intel: "9984e3a8b076bdc4c982329f2df2e6c47d54a1b35c3681c7408b63833ecff9bd"
 
   url "https://github.com/Cocoon-break/xpaste/releases/download/v#{version}/xPaste_#{version}_#{arch}.dmg"
   name "xPaste"
